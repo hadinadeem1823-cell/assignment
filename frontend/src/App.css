@@ -1,0 +1,69 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #050b18, #020617);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+
+/* MAIN APP */
+.app {
+  width: 500px;
+  padding: 30px;
+  border-radius: 16px;
+  background: rgba(255,255,255,0.08);
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.2);
+}
+
+/* TITLE */
+.title {
+  text-align: center;
+  margin-bottom: 25px;
+  color: #00f7ff;
+}
+
+/* ERROR */
+.error {
+  color: #ff9b9b;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* USERS LIST */
+.users {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* USER CARD */
+.user-card {
+  padding: 15px;
+  border-radius: 12px;
+  background: rgba(255,255,255,0.12);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.user-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 0 20px rgba(0,255,255,0.4);
+}
+
+/* TEXT */
+.name {
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.meta {
+  font-size: 14px;
+  opacity: 0.8;
+}
